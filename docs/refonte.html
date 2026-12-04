@@ -1111,6 +1111,38 @@
 .christmas-offers .creator-contact-label,.christmas-offers .creator-contact-description,.christmas-offers .creator-contact-brand{color:#173c31!important;text-shadow:none!important}
 .poster-foot{background:transparent}
 @media(max-width:360px){.edition-brand{font-size:13px;padding:16px}.edition-hero h1{font-size:46px}.poster-body{padding-inline:10px}}
+
+/* Collection festive : gravure géométrique originale, sans photographie synthétique. */
+.editorial-screen{background:#f8f2e5!important}
+.editorial-screen .edition-brand{background:#f8f2e5;color:#183d31;border-bottom:3px double #ad905b}
+.edition-hero{position:relative;isolation:isolate;overflow:hidden;background:#143b30!important;border:1px solid #bca16b;outline:1px solid #bca16b;outline-offset:-10px;padding:64px clamp(26px,8vw,64px) 44px!important}
+.edition-hero::before{content:"";position:absolute;z-index:-1;right:-75px;top:-95px;width:280px;height:280px;border:1px solid #bca16b;border-radius:50%;box-shadow:0 0 0 12px #143b30,0 0 0 13px #bca16b,0 0 0 25px #143b30,0 0 0 26px #bca16b;opacity:.65}
+.edition-hero h1{color:#fff4db;font-size:clamp(54px,13vw,100px)!important;letter-spacing:-.055em}
+.edition-hero .edition-eyebrow{color:#f0d39a;border-bottom:1px solid #bca16b;padding-bottom:12px}
+.edition-cta{background:#8c263b!important;color:#fff8e9!important;border:1px solid #d5b77e!important;border-radius:0!important;padding:19px!important}
+.edition-rule{border-top:3px double #bca16b}
+.festive-mark{width:100%;max-width:290px;height:100px;margin:0 0 22px;display:block;color:#d4b77e}
+.greeting .edition-hero{background:#76273a!important}
+.greeting .edition-hero::before{display:none}
+.poster-head{background:#143b30!important;border-bottom:5px double #bca16b}
+.poster-date{letter-spacing:.13em;text-transform:uppercase}
+.poster-head h1{color:#fff4db!important}
+.app .offer{--trade:#244c3c;--trade-paper:#fffaf0;--trade-ink:#772b3c;border:1px solid #bca16b!important;border-radius:0!important;background:var(--trade-paper)!important;box-shadow:0 5px 16px #392a1610!important;overflow:hidden}
+.app .offer .offer-heading{background:var(--trade)!important;border-bottom:4px double #d7bc83!important;padding:27px 19px!important}
+.app .offer .offer-body{background:var(--trade-paper)!important}
+.app .offer .premium-hero,.app .offer .serenity-discount,.app .offer .offer-value{color:var(--trade-ink)!important}
+.app .offer .merchant{font-size:clamp(24px,6.8vw,42px)!important}
+.app .offer .offer-message{line-height:1.28!important}
+.app .offer .offer-line{overflow-wrap:anywhere}
+.app .offer .detail{border-top:1px solid #d6c9b0;padding-top:14px}
+.app .offer:is(.harmonie-card,.serenity-card,.inside-shine-card,.magie-rose-card){--trade:#55433e;--trade-paper:#fcf5ee;--trade-ink:#8b4657}
+.app .offer:is(.casa-verde-card,.nook-card,.delphine-card,.matness-card,.arbona-card,.cokeit-card,.taline-card){--trade:#65382a;--trade-paper:#fff5e3;--trade-ink:#922f32}
+.app .offer:is(.cercle-card,.bonheur-card,.marianne-card,.galerie-pierre-card,.artisanat-card,.atelier-printemps-card){--trade:#3b4c42;--trade-paper:#f6f1e5;--trade-ink:#80512c}
+.app .offer:is(.golden-souls-card,.coquetterie-card,.lm-card,.jojo-card){--trade:#67283b;--trade-paper:#fff6ee;--trade-ink:#67283b}
+.app .offer.axa-card{--trade:#233f53;--trade-paper:#f7f8f5;--trade-ink:#233f53}
+.app .offer.pms-card{--trade:#25513b;--trade-paper:#fffaf0;--trade-ink:#a64b1d}
+.app .offer .actions a{border-radius:0!important;min-height:44px}
+@media(max-width:360px){.edition-hero{padding-inline:25px!important}.edition-hero h1{font-size:49px!important}.festive-mark{height:75px}}
 </style></head><body><main id="application"><div class="loading">Les Vitrines de Vence</div></main><script>/* Calendrier de Noël 2026 – date publique vérifiée par le serveur. */
 (()=>{
 'use strict';
@@ -1208,8 +1240,8 @@ return `<article data-stats-id="${esc(statsIds.get(o.date+'|'+o.commerce)||'')}"
 function panel(title,content,canRetry=false){return `<div class="panel"><h2>${esc(title)}</h2><p>${esc(content)}</p>${canRetry?'<button class="btn alt" id="retry">Réessayer</button>':''}</div>`;}
 function render(){const date=currentDate();lastRenderedDate=date||'';
 if(!preview&&!date){root.innerHTML=`<div class="app screen">${panel(error?'Vérification temporairement indisponible':'Vérification du calendrier',error||'Chargement de la date et des offres…',!!error)}</div>`;bind();return;}
-if(!preview&&date==='2026-12-25'){root.innerHTML=`<div class="app editorial-screen greeting"><header class="edition-brand">Les Vitrines de Vence <span>Noël 2026</span></header><section class="edition-hero"><p class="edition-eyebrow">25 décembre 2026</p><h1>Joyeux<br>Noël !</h1><p>Les commerçants de Vence vous souhaitent un merveilleux Noël.</p><div class="edition-rule"></div><p>Merci de faire vivre le commerce de proximité.</p></section></div>`;statsRender();return;}
-if(view==='accueil'){root.innerHTML=`<div class="app editorial-screen"><header class="edition-brand">Les Vitrines de Vence <span>Noël 2026</span></header><section class="edition-hero"><p class="edition-eyebrow">Du 1er au 24 décembre</p><h1>Le calendrier<br>de Noël</h1><p>Chaque jour, une nouvelle occasion de découvrir les commerces de Vence.</p><button class="edition-cta" id="go">Voir les offres du jour <span aria-hidden="true">→</span></button><div class="edition-rule"></div><p class="edition-note">Un seul QR code. De nouvelles offres chaque jour.<br>Sans inscription.</p></section><div class="mode-caption">${preview?'APERÇU DU 27 NOVEMBRE 2026 — OFFRES FICTIVES':'CALENDRIER DE NOËL · DU 1er AU 25 DÉCEMBRE 2026'}</div></div>`;bind();return;}
+if(!preview&&date==='2026-12-25'){root.innerHTML=`<div class="app editorial-screen greeting"><header class="edition-brand">Les Vitrines de Vence <span>Noël 2026</span></header><section class="edition-hero"><svg class="festive-mark" viewBox="0 0 290 100" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.2"><path d="M12 85H278M145 7L116 39H129L101 65H122L93 85H197L168 65H189L161 39H174Z M145 85V97 M32 85V47L55 29L78 47V85 M42 85V62H54V85 M62 52H70V63H62Z M212 85V51L237 32L262 51V85 M222 85V64H233V85 M242 57H252V68H242Z"/><path d="M145 0V12M139 6H151"/></svg><p class="edition-eyebrow">25 décembre 2026</p><h1>Joyeux<br>Noël !</h1><p>Les commerçants de Vence vous souhaitent un merveilleux Noël.</p><div class="edition-rule"></div><p>Merci de faire vivre le commerce de proximité.</p></section></div>`;statsRender();return;}
+if(view==='accueil'){root.innerHTML=`<div class="app editorial-screen"><header class="edition-brand">Les Vitrines de Vence <span>Noël 2026</span></header><section class="edition-hero"><svg class="festive-mark" viewBox="0 0 290 100" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.2"><path d="M12 85H278M145 7L116 39H129L101 65H122L93 85H197L168 65H189L161 39H174Z M145 85V97 M32 85V47L55 29L78 47V85 M42 85V62H54V85 M62 52H70V63H62Z M212 85V51L237 32L262 51V85 M222 85V64H233V85 M242 57H252V68H242Z"/><path d="M145 0V12M139 6H151"/></svg><p class="edition-eyebrow">Du 1er au 24 décembre</p><h1>Le calendrier<br>de Noël</h1><p>Chaque jour, une nouvelle occasion de découvrir les commerces de Vence.</p><button class="edition-cta" id="go">Voir les offres du jour <span aria-hidden="true">→</span></button><div class="edition-rule"></div><p class="edition-note">Un seul QR code. De nouvelles offres chaque jour.<br>Sans inscription.</p></section><div class="mode-caption">${preview?'APERÇU DU 27 NOVEMBRE 2026 — OFFRES FICTIVES':'CALENDRIER DE NOËL · DU 1er AU 25 DÉCEMBRE 2026'}</div></div>`;bind();return;}
 if(view==='qr'){root.innerHTML=`<div class="app editorial-screen"><header class="edition-brand">Les Vitrines de Vence <span>Noël 2026</span></header><section class="edition-guide"><p class="edition-eyebrow">Mode d’emploi</p><h1>Un QR, un rendez-vous chaque jour.</h1><ol><li>Scannez le même QR code chaque jour.</li><li>Découvrez les offres du jour.</li><li>Présentez l’offre en boutique selon ses conditions.</li></ol><p>Revenez demain pour de nouvelles surprises.</p></section><div class="navigation"><button class="btn" id="back">Retour aux offres</button><button class="btn alt" id="home">Accueil</button></div></div>`;bind();return;}
 const offers=offersOn(date);let content;
 if(error)content=panel('Connexion momentanément indisponible',error,true);

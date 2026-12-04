@@ -3,7 +3,7 @@
 'use strict';
 const root=document.getElementById('application');
 const base=new URL('./',document.currentScript.src);
-const asset=name=>new URL('assets/'+name,base).href;
+const asset=name=>new URL('assets/'+name,'https://les-vitrines-de-vence.github.io/noel-vence/').href;
 const params=new URLSearchParams(location.search);
 const preview=params.get('apercu')==='1'&&params.get('date')==='2026-11-27'&&['1','2'].includes(params.get('essai'));
 const nPreview=preview?Number(params.get('essai')):0;

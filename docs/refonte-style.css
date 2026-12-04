@@ -1,0 +1,1112 @@
+/* Calendrier 2026 — cinq images originales, aucune image de décoration supplémentaire. */
+:root{font-family:Arial,Helvetica,sans-serif;color:#183d30;background:#f5f1e8;font-synthesis:none}
+*{box-sizing:border-box}html,body{margin:0;min-height:100%}button,a{touch-action:manipulation}button{font:inherit;cursor:pointer}a{color:inherit}button:focus-visible,a:focus-visible{outline:3px solid #e8b446;outline-offset:3px}
+.app{width:100%;max-width:760px;margin:auto;min-height:100svh;background:transparent}.full-image,.qr-image{position:relative;line-height:0}.full-image img,.qr-image img{display:block;width:100%;height:auto}.overlay-button{position:absolute;left:16.5%;width:67%;top:83.5%;height:7%;background:transparent;border:0;border-radius:60px}.mode-caption{font:700 12px/1.4 Arial,sans-serif;text-align:center;padding:12px;color:#164b35}.loading{padding:40vh 20px;text-align:center}
+/* Le fond est une seule image non déformée. Le fond neutre n'apparaît que si le contenu dépasse sa hauteur. */
+.christmas-offers{position:relative;isolation:isolate;display:flex;flex-direction:column;min-height:max(100svh, min(177.68vw,1350px));background:url('assets/fond-offres.webp') center top / 100% auto no-repeat}
+.poster-head{position:relative;width:100%;aspect-ratio:941 / 355;flex:none}.poster-date{position:absolute;left:18%;right:18%;top:76%;height:16%;display:flex;align-items:center;justify-content:center;text-transform:capitalize;text-align:center;color:#503214;font:700 clamp(11px,3.2vw,22px)/1.1 Arial,sans-serif}
+.poster-body{position:relative;flex:1 0 auto;min-width:0;width:100%;padding:0 clamp(15px,5.6vw,43px);display:flex;flex-direction:column;gap:10px;background:transparent}.offers{display:flex;flex-direction:column;gap:16px;min-width:0}.offer{background:#fff7ea;border:1.5px solid #d4ae68;border-radius:16px;overflow:hidden;color:#312820;min-width:0}.offer-heading{padding:clamp(12px,3vw,20px) 12px 12px;text-align:center;border-bottom:1px solid #d9c39d}.merchant{font:800 clamp(20px,5.2vw,34px)/1.14 Arial,sans-serif;color:#07382c;text-transform:uppercase;text-wrap:balance;overflow-wrap:break-word}.merchant--long{font-size:clamp(18px,4.5vw,29px)}.merchant--very-long{font-size:clamp(16px,4vw,25px)}.location{margin:8px auto 0;font:500 clamp(12px,3.1vw,16px)/1.4 Arial,sans-serif;color:#4b4034}.offer-body{padding:clamp(14px,3vw,22px) clamp(12px,3vw,22px) clamp(16px,4vw,28px)}.content{display:flex;flex-direction:column;gap:clamp(12px,3vw,18px);max-width:590px;margin:auto;text-align:center;min-width:0}.offer-message{display:flex;flex-direction:column;align-items:center;gap:clamp(10px,2.6vw,17px);margin:0;color:#76273c;font:700 clamp(19px,4.5vw,29px)/1.3 Arial,sans-serif;overflow-wrap:break-word;text-wrap:pretty}.offer-line{display:block;width:100%}.offer-line+.offer-line{border-top:1px solid #dcccb5;padding-top:clamp(10px,2.4vw,16px)}.offer-value{font-weight:850;font-size:1.2em;color:#8e263e;letter-spacing:-.025em}.detail{margin:0;color:#514436;font:400 clamp(13px,3.1vw,16px)/1.5 Arial,sans-serif;white-space:pre-line;overflow-wrap:break-word}.fine{margin:0;font:14px/1.4 Arial,sans-serif}.actions{display:flex;flex-wrap:wrap;gap:8px;justify-content:center}.actions:empty{display:none}.btn{display:inline-flex;align-items:center;justify-content:center;min-height:44px;max-width:100%;padding:10px 15px;border:1px solid #d5ad66;border-radius:24px;background:#790d29;color:white;font:700 clamp(12px,3vw,15px)/1.2 Arial,sans-serif;text-decoration:none;text-align:center;overflow-wrap:anywhere}.btn.alt{background:#164b35}.pill{align-self:center;background:#f3d78e;color:#4e191b;padding:6px 10px;border-radius:6px;font-size:12px;font-weight:700}
+/* Rectangle crème demandé, contraste renforcé. */
+.notice{margin:0 auto;padding:10px 12px;width:100%;max-width:620px;background:#fff5df;color:#164b35;border:1px solid #d4ae68;border-radius:8px;text-align:center;font:600 clamp(12px,2.8vw,15px)/1.45 Arial,sans-serif}
+.poster-foot{padding:14px 12px 8px;text-align:center;background:transparent}.signature{display:block;width:min(75%,496px);margin:auto;border-radius:8px;overflow:hidden;line-height:0}.signature img{display:block;width:100%;height:auto}.navigation{display:flex;justify-content:center;flex-wrap:wrap;gap:8px;padding:8px 12px max(16px,env(safe-area-inset-bottom));background:transparent}.panel{margin:12px 0;background:#fff5df;color:#164b35;border:1px solid #d4ae68;border-radius:14px;padding:20px 14px;text-align:center}.screen>.panel{margin:20px}.panel h2{margin:0 0 10px;font-size:clamp(21px,5vw,29px);color:#76273c}.panel p{font-size:15px;line-height:1.5}.teaser-offers .offer-message{font-size:clamp(25px,6vw,39px)}
+/* Présentation Serenity du 4 décembre conservée. */
+.serenity-card .merchant{display:flex;flex-direction:column;gap:3px}.serenity-subtitle{font-size:.72em;letter-spacing:.075em}.serenity-card .offer-message{gap:12px}.serenity-card .serenity-tariff-intro{display:none}.serenity-card .serenity-tariff-row{display:flex;flex-direction:column;gap:3px;border:0;padding:4px 0}.serenity-service{font-size:clamp(16px,3.8vw,23px);color:#683248}.serenity-price{display:flex;align-items:baseline;justify-content:center;flex-wrap:wrap;gap:4px 10px}.serenity-current-price{font-size:clamp(24px,5.7vw,34px);color:#8e263e}.serenity-old-price{font-size:clamp(13px,2.9vw,17px);font-weight:400;color:#776759}
+/* Prototype publicitaire Papeterie Multi-Services — 12 décembre. */
+.pms-card{background:#fffaf0;border:2px solid #d4ae68;box-shadow:none}.pms-card .offer-heading{border-bottom:0;padding-bottom:12px}.pms-card .offer-body{padding:8px clamp(10px,4vw,28px) 22px}.pms-card .offer-message{gap:10px;color:#164b35;line-height:1.2}.pms-card .pms-kicker{font-size:clamp(11px,2.5vw,15px);letter-spacing:.13em;color:#79501e}.pms-card .pms-hero{display:flex;flex-direction:column;align-items:center;gap:2px;width:100%}.pms-card .pms-hero strong{font-size:clamp(64px,16vw,112px);font-weight:900;letter-spacing:-.055em;line-height:.98;color:#b84d00}.pms-card .pms-hero span{font-size:clamp(17px,4.5vw,30px);font-weight:850}.pms-card .pms-loyalty{font-size:clamp(13px,3.3vw,19px)}.pms-card .pms-example{display:flex;flex-direction:column;align-items:center;width:100%;gap:5px;background:#164b35;color:#fffaf0;border-radius:12px;padding:clamp(14px,4vw,25px) 10px;font-size:clamp(13px,3.7vw,20px)}.pms-card .pms-example-label{font-size:12px;letter-spacing:.13em;color:#f4cc7b}.pms-card .pms-equals{font-size:20px;line-height:1}.pms-card .pms-example strong{font-size:clamp(44px,12vw,76px);line-height:1;color:#f4cc7b;font-weight:900}.pms-card .pms-slogan{font:700 clamp(16px,4vw,24px)/1.35 Georgia,serif}.pms-card .detail{font-size:clamp(12px,2.8vw,14px);line-height:1.45;color:#514436}
+@media(max-width:420px){.poster-body{padding-inline:12px}.offer-heading{padding-inline:10px}.offer-body{padding-inline:12px}.poster-date{font-size:clamp(11px,3.1vw,15px)}}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important}}
+
+/* Présentation premium commune aux 27 offres : mêmes principes graphiques que Papeterie. */
+.editorial-card{background:#fffaf0;border:2px solid #d4ae68;box-shadow:none}
+.editorial-card .offer-heading{padding-bottom:clamp(12px,2.8vw,18px);border-bottom:0}
+.editorial-card .offer-body{padding-top:8px}
+.editorial-card .offer-message{gap:clamp(8px,2.4vw,15px);line-height:1.26;color:#164b35}
+.premium-kicker{display:block;font:700 clamp(11px,2.5vw,15px)/1.3 Arial,sans-serif;color:#79501e;letter-spacing:.13em;text-transform:uppercase;margin-bottom:clamp(4px,1vw,9px)}
+.premium-line{display:block;max-width:100%;width:100%;text-align:center;overflow-wrap:break-word}
+.editorial-card .premium-line+.premium-line{border-top:0;padding-top:0}
+.premium-benefit{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:clamp(4px,1.2vw,8px);padding:clamp(11px,2.4vw,17px) 5px}
+.premium-benefit .premium-hero{display:block;font:900 clamp(30px,8vw,67px)/1.06 Arial,sans-serif;color:#b84d00;letter-spacing:-.038em;overflow-wrap:anywhere;text-wrap:balance}
+.premium-benefit .premium-benefit-copy{display:block;font:700 clamp(16px,4vw,24px)/1.3 Arial,sans-serif;color:#164b35;text-wrap:pretty}
+.premium-benefit--panel{background:#164b35;border-radius:12px;padding:clamp(15px,3.5vw,24px) 10px;color:#fffaf0}
+.premium-benefit--panel .premium-hero{color:#f4cc7b;font-size:clamp(28px,7vw,57px)}
+.premium-benefit--panel .premium-benefit-copy,.premium-benefit--panel .premium-inline-value,.premium-benefit--panel .premium-gift{color:#fffaf0}
+.premium-description{display:block;color:#164b35;font:700 clamp(16px,4vw,23px)/1.35 Arial,sans-serif;padding:0 clamp(2px,1.5vw,12px);text-wrap:pretty}
+.premium-description--lead{font-size:clamp(21px,4.8vw,29px);padding:clamp(9px,2vw,15px) 4px}
+.premium-inline-value{color:#b84d00;font-size:1.15em;white-space:normal}
+.premium-gift{font-weight:850;color:#b84d00}
+.editorial-card .detail{font-size:clamp(12px,2.8vw,14px);line-height:1.45;color:#514436}
+.editorial-card .fine strong{font-weight:900;color:#8e263e}
+.serenity-card .premium-kicker{font-size:clamp(11px,2.5vw,15px);letter-spacing:.13em}
+.serenity-card .offer-message .premium-kicker{border:0;padding:0;color:#79501e}
+
+/* Contact Graphiste 360° : invitation discrète, aucun grand panneau ni fond vert. */
+.creator-contact{
+  width:calc(100% - 32px);
+  max-width:450px;
+  margin:8px auto max(16px,env(safe-area-inset-bottom));
+  padding:5px 4px 10px;
+  background:transparent;
+  border:0;
+  border-radius:0;
+  color:#164b35;
+  text-align:center;
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  gap:7px;
+  font:500 clamp(12px,2.7vw,14px)/1.4 Arial,sans-serif;
+}
+.creator-contact-label{display:block;overflow-wrap:break-word}
+.christmas-offers .creator-contact-label{
+  color:#fffaf0;
+  text-shadow:0 1px 4px rgba(0,0,0,.7);
+}
+.creator-contact-link{
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  min-height:44px;
+  width:auto;
+  max-width:100%;
+  padding:9px 16px;
+  text-align:center;
+  text-decoration:none;
+  background:#fffaf0;
+  color:#164b35;
+  border:1px solid #d4ae68;
+  border-radius:30px;
+  font:600 clamp(12px,2.6vw,13px)/1.35 Arial,sans-serif;
+  overflow-wrap:break-word;
+}
+.creator-contact-link:hover{background:#fff0d5}
+@media(max-width:360px){
+  .editorial-card .premium-benefit .premium-hero{font-size:clamp(28px,8vw,38px)}
+  .editorial-card .premium-description{font-size:clamp(15px,4vw,18px)}
+  .creator-contact{width:calc(100% - 24px);padding:5px 0 10px}
+  .creator-contact-link{padding:9px 11px}
+}
+
+/* Raccord continu du fond de Noël – éléments graphiques existants uniquement. */
+/* Conserver le haut original et prolonger uniquement la partie décorative centrale.
+   Le bas contenant déjà la signature n'est pas répété : aucune cassure ni fond artificiel. */
+.christmas-offers{
+  background:none;
+}
+.christmas-offers::before{
+  content:"";
+  position:absolute;
+  inset:0;
+  pointer-events:none;
+  z-index:-1;
+  border:0 solid transparent;
+  border-image-source:url('assets/fond-offres.webp');
+  border-image-slice:355 0 400 0 fill;
+  border-image-width:min(37.73vw, 286.8px) 0 0 0;
+  border-image-repeat:stretch round;
+}
+
+/* 1er décembre — Harmonie Institut : hiérarchie publicitaire sur mesure.
+   Structure, contenu et palette existante conservés ; styles limités à cette offre. */
+.harmonie-card .offer-heading{
+  padding:clamp(19px,4vw,29px) clamp(12px,3vw,24px) 4px;
+}
+.harmonie-card .merchant{
+  font-size:clamp(24px,6.2vw,38px);
+  letter-spacing:.012em;
+  line-height:1.12;
+}
+.harmonie-card .offer-body{
+  padding:clamp(12px,3vw,20px) clamp(18px,4vw,32px) clamp(24px,5vw,36px);
+}
+.harmonie-card .content{gap:clamp(15px,3.6vw,22px)}
+.harmonie-card .offer-message{gap:clamp(12px,2.8vw,19px)}
+.harmonie-card .premium-kicker{
+  margin:2px 0 0;
+  font-size:clamp(12px,2.8vw,15px);
+  letter-spacing:.14em;
+  color:#755329;
+}
+.harmonie-card .premium-benefit{
+  gap:clamp(6px,1.3vw,10px);
+  padding:clamp(9px,2.2vw,14px) 0 clamp(18px,3.8vw,26px);
+}
+.harmonie-card .premium-benefit .premium-hero{
+  font-size:clamp(77px,20vw,118px);
+  line-height:.95;
+  letter-spacing:-.055em;
+  color:#aa4b0c;
+}
+.harmonie-card .premium-benefit .premium-benefit-copy{
+  font-size:clamp(18px,4.25vw,25px);
+  font-weight:850;
+  letter-spacing:.085em;
+  color:#164b35;
+  text-transform:uppercase;
+}
+.harmonie-card .premium-benefit::after{
+  content:"";
+  width:clamp(76px,19vw,116px);
+  height:2px;
+  margin-top:clamp(10px,2vw,15px);
+  border-radius:2px;
+  background:#c4a15c;
+}
+.harmonie-card .premium-description{
+  max-width:31ch;
+  margin:0 auto;
+  padding:0;
+  font-size:clamp(17px,4.3vw,23px);
+  font-weight:650;
+  line-height:1.42;
+  color:#164b35;
+  text-wrap:pretty;
+}
+.harmonie-card .detail{
+  max-width:47ch;
+  margin:0 auto;
+  padding:clamp(10px,2.7vw,16px) 0 0;
+  border-top:1px solid #e2d0b0;
+  font-size:clamp(13px,3.1vw,15px);
+  line-height:1.48;
+  color:#574b3f;
+}
+.harmonie-card .actions{margin-top:0}
+.harmonie-card .actions .btn{
+  min-width:min(225px,100%);
+  min-height:48px;
+  padding:12px 24px;
+  border-radius:999px;
+  background:#76122c;
+  border:1px solid #c9a35e;
+  color:#fffaf0;
+  font-size:clamp(15px,3.6vw,17px);
+  letter-spacing:.035em;
+}
+.harmonie-card .actions .btn:hover{background:#631024}
+@media(max-width:360px){
+  .harmonie-card .offer-body{padding-inline:16px}
+  .harmonie-card .premium-benefit .premium-hero{font-size:clamp(68px,20vw,77px)}
+}
+
+/* 2 décembre — Casa Verde / Le Temps des Saveurs.
+   Deux réductions présentées avec la même élégance, sur fond crème continu.
+   Aucun encart vert ou nouvelle image ; règles limitées à cette seule offre. */
+.casa-verde-card .offer-heading {
+  padding:clamp(19px,4.1vw,29px) clamp(14px,3.4vw,25px) 10px;
+}
+.casa-verde-card .merchant {
+  font-size:clamp(22px,5.5vw,33px);
+  line-height:1.15;
+  letter-spacing:.01em;
+}
+.casa-verde-card .location {margin-top:12px}
+.casa-verde-card .offer-body {
+  padding:clamp(10px,2.7vw,18px) clamp(18px,4.2vw,32px) clamp(23px,5vw,34px);
+}
+.casa-verde-card .content {gap:clamp(15px,3.6vw,22px)}
+.casa-verde-card .offer-message {gap:0}
+.casa-verde-card .premium-kicker {
+  margin:0 0 clamp(13px,3vw,23px);
+  color:#79501e;
+  font-size:clamp(11px,2.7vw,15px);
+  letter-spacing:.15em;
+}
+.casa-verde-card .premium-benefit,
+.casa-verde-card .premium-benefit--panel {
+  width:100%;
+  margin:0;
+  padding:clamp(14px,3vw,22px) 4px clamp(18px,3.7vw,26px);
+  background:transparent;
+  border:0;
+  border-radius:0;
+  color:#164b35;
+  gap:clamp(8px,1.8vw,13px);
+}
+.casa-verde-card .premium-benefit--panel {
+  position:relative;
+  border-top:1px solid #d4b47b;
+  padding-top:clamp(25px,5vw,35px);
+  padding-bottom:clamp(11px,2.6vw,20px);
+}
+.casa-verde-card .premium-benefit--panel::before {
+  content:"";
+  display:block;
+  position:absolute;
+  left:50%;top:-2px;
+  transform:translateX(-50%);
+  width:56px;height:3px;
+  border-radius:3px;
+  background:#bd9855;
+}
+.casa-verde-card .premium-benefit .premium-hero,
+.casa-verde-card .premium-benefit--panel .premium-hero {
+  font-size:clamp(70px,18vw,112px);
+  line-height:.95;
+  letter-spacing:-.055em;
+  color:#aa4b0c;
+}
+.casa-verde-card .premium-benefit--panel .premium-hero {color:#862b3f}
+.casa-verde-card .premium-benefit .premium-benefit-copy,
+.casa-verde-card .premium-benefit--panel .premium-benefit-copy {
+  max-width:33ch;
+  margin:auto;
+  padding:0;
+  color:#164b35;
+  font-size:clamp(17px,4.2vw,23px);
+  font-weight:700;
+  line-height:1.38;
+  text-wrap:pretty;
+}
+.casa-verde-card .detail {
+  max-width:43ch;
+  margin:0 auto;
+  padding-top:clamp(13px,2.8vw,19px);
+  color:#574b3f;
+  font-size:clamp(13px,3vw,15px);
+  line-height:1.5;
+}
+@media(max-width:360px) {
+  .casa-verde-card .offer-body {padding-inline:15px}
+  .casa-verde-card .premium-benefit .premium-hero,
+  .casa-verde-card .premium-benefit--panel .premium-hero {font-size:clamp(62px,18vw,70px)}
+  .casa-verde-card .premium-benefit .premium-benefit-copy {font-size:16px}
+}
+
+/* 3 décembre – Cercle Créatif : mise en valeur du cadeau et de l'atelier.
+   Styles exclusivement locaux, sans changement d'offre ni de fond. */
+.cercle-card .offer-heading {
+  padding:clamp(21px,4.6vw,31px) clamp(12px,3vw,24px) clamp(9px,2vw,16px);
+}
+.cercle-card .merchant {
+  font-size:clamp(24px,6.1vw,38px);
+  line-height:1.14;
+  letter-spacing:.012em;
+}
+.cercle-card .offer-body {
+  padding:clamp(12px,3vw,20px) clamp(18px,4.5vw,35px) clamp(24px,5vw,35px);
+}
+.cercle-card .content {gap:clamp(14px,3.4vw,24px)}
+.cercle-card .offer-message {gap:clamp(8px,2vw,13px)}
+.cercle-card .premium-kicker {
+  margin:0 0 clamp(10px,2.1vw,18px);
+  color:#79501e;
+  font-size:clamp(12px,2.7vw,15px);
+  letter-spacing:.16em;
+}
+.cercle-card .premium-benefit {
+  padding:0 0 clamp(14px,3vw,20px);
+  gap:3px;
+}
+.cercle-card .premium-benefit .premium-hero {
+  font-size:clamp(78px,20vw,120px);
+  line-height:.97;
+  color:#aa4b0c;
+  letter-spacing:-.045em;
+}
+.cercle-card .premium-benefit .premium-benefit-copy {
+  font-size:clamp(20px,5vw,29px);
+  font-weight:850;
+  color:#164b35;
+  letter-spacing:.13em;
+  text-transform:uppercase;
+}
+.cercle-card .premium-description--lead {
+  max-width:32ch;
+  margin:clamp(8px,2vw,13px) auto 0;
+  padding:0;
+  font-size:clamp(16px,3.8vw,20px);
+  font-weight:550;
+  line-height:1.4;
+}
+.cercle-card .premium-description:not(.premium-description--lead) {
+  max-width:28ch;
+  margin:0 auto clamp(9px,2vw,14px);
+  padding:0;
+  color:#164b35;
+  font:700 clamp(21px,5.2vw,30px)/1.28 Georgia,serif;
+  text-wrap:balance;
+}
+.cercle-card .detail {
+  max-width:42ch;
+  margin:0 auto;
+  padding-top:clamp(15px,3.5vw,22px);
+  border-top:1px solid #dfcba8;
+  font-size:clamp(13px,3vw,15px);
+  font-weight:400;
+  line-height:1.6;
+  color:#56483c;
+  white-space:pre-line;
+  text-wrap:pretty;
+}
+@media(max-width:360px) {
+  .cercle-card .offer-body {padding-inline:16px}
+  .cercle-card .premium-benefit .premium-hero {font-size:clamp(65px,20vw,78px)}
+  .cercle-card .premium-description:not(.premium-description--lead) {font-size:clamp(19px,5.1vw,23px)}
+}
+
+/* Vendredi 4 décembre — Serenity by Laloux : prix lisibles, restitution fidèle.
+   Uniquement cette carte : fond de Noël et autres journées inchangés. */
+.serenity-card {
+  background:#fffaf0;
+  border:2px solid #d4ae68;
+}
+.serenity-card .offer-heading {
+  border-bottom:0;
+  padding:clamp(19px,4.2vw,29px) clamp(12px,3vw,23px) clamp(8px,1.8vw,13px);
+}
+.serenity-card .merchant {
+  gap:clamp(5px,1vw,8px);
+  font-size:clamp(22px,5.6vw,36px);
+  line-height:1.12;
+  letter-spacing:.015em;
+}
+.serenity-card .serenity-subtitle {
+  font-size:.63em;
+  font-weight:650;
+  letter-spacing:.15em;
+  color:#72532c;
+}
+.serenity-card .location {
+  margin-top:clamp(11px,2.5vw,18px);
+}
+.serenity-card .offer-body {
+  padding:clamp(8px,2vw,16px) clamp(17px,4.1vw,33px) clamp(22px,4.8vw,34px);
+}
+.serenity-card .content {gap:clamp(14px,3.1vw,22px)}
+.serenity-card .offer-message {
+  gap:0;
+  color:#164b35;
+  line-height:1.25;
+}
+.serenity-card .premium-kicker {
+  font-size:clamp(11px,2.7vw,15px);
+  letter-spacing:.15em;
+  margin:0 0 clamp(15px,3.6vw,25px);
+}
+.serenity-card .serenity-main {
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  gap:clamp(4px,1.3vw,9px);
+  padding:0 0 clamp(18px,4vw,28px);
+  width:100%;
+}
+.serenity-card .serenity-discount {
+  color:#aa4b0c;
+  font:900 clamp(70px,18vw,108px)/.98 Arial,sans-serif;
+  letter-spacing:-.055em;
+}
+.serenity-card .serenity-main-copy {
+  color:#164b35;
+  font:750 clamp(19px,4.5vw,29px)/1.25 Arial,sans-serif;
+  text-wrap:balance;
+}
+.serenity-card .serenity-tariff-intro {
+  display:block;
+  width:100%;
+  padding:clamp(12px,2.8vw,17px) 0 clamp(5px,1.2vw,8px);
+  border-top:1px solid #d6bd90;
+  color:#79501e;
+  font:700 clamp(11px,2.7vw,15px)/1.35 Arial,sans-serif;
+  letter-spacing:.1em;
+  text-transform:uppercase;
+}
+.serenity-card .serenity-tariff-row {
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  justify-content:center;
+  width:100%;
+  gap:clamp(4px,1vw,7px);
+  padding:clamp(13px,3.2vw,22px) 4px;
+  border:0;
+}
+.serenity-card .serenity-tariff-row + .serenity-tariff-row {
+  border-top:1px solid #e1d2b8;
+}
+.serenity-card .serenity-service {
+  color:#164b35;
+  font:750 clamp(15px,3.7vw,21px)/1.25 Arial,sans-serif;
+  letter-spacing:.015em;
+  overflow-wrap:anywhere;
+}
+.serenity-card .serenity-price {
+  display:flex;
+  align-items:baseline;
+  justify-content:center;
+  flex-wrap:wrap;
+  gap:4px clamp(11px,2.5vw,18px);
+}
+.serenity-card .serenity-current-price {
+  font:850 clamp(30px,7.5vw,45px)/1.15 Arial,sans-serif;
+  color:#862b3f;
+  white-space:nowrap;
+}
+.serenity-card .serenity-old-price {
+  font:400 clamp(13px,2.9vw,16px)/1.3 Arial,sans-serif;
+  color:#76695c;
+  white-space:nowrap;
+}
+.serenity-card .serenity-old-price s {
+  text-decoration-thickness:1px;
+}
+.serenity-card .detail {
+  max-width:43ch;
+  margin:0 auto;
+  padding-top:clamp(11px,2.6vw,17px);
+  border-top:1px solid #d6bd90;
+  font-size:clamp(13px,3vw,15px);
+  color:#56483c;
+}
+.serenity-card .actions {
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  gap:clamp(8px,2vw,12px);
+}
+.serenity-card .actions .btn {
+  flex:0 1 auto;
+  min-height:46px;
+  padding:11px clamp(11px,2.7vw,18px);
+  font-size:clamp(12px,3vw,15px);
+  border-radius:999px;
+}
+@media(max-width:360px) {
+  .serenity-card .offer-body {padding-inline:13px}
+  .serenity-card .serenity-discount {font-size:clamp(60px,17.5vw,70px)}
+  .serenity-card .actions .btn {font-size:12px;padding-inline:10px}
+}
+
+/* 5 décembre — Golden Souls : une seule remise, une présentation bijouterie.
+   Intervention strictement limitée à cette fiche, fond original préservé. */
+.golden-souls-card {
+  background:#fffaf0;
+  border:2px solid #d4ae68;
+}
+.golden-souls-card .offer-heading {
+  padding:clamp(22px,4.8vw,33px) clamp(12px,3vw,24px) clamp(8px,2vw,16px);
+}
+.golden-souls-card .merchant {
+  font-size:clamp(25px,6.3vw,39px);
+  letter-spacing:.025em;
+  line-height:1.1;
+}
+.golden-souls-card .location {
+  margin-top:clamp(9px,2.3vw,15px);
+  font-size:clamp(12px,3.1vw,16px);
+}
+.golden-souls-card .offer-body {
+  padding:clamp(10px,2.4vw,18px) clamp(16px,4.6vw,34px) clamp(25px,5vw,38px);
+}
+.golden-souls-card .content {
+  gap:clamp(20px,4.4vw,32px);
+}
+.golden-souls-card .offer-message {
+  gap:0;
+}
+.golden-souls-card .premium-kicker {
+  margin:0 0 clamp(16px,3.8vw,25px);
+  font-size:clamp(11px,2.6vw,15px);
+  color:#79501e;
+  letter-spacing:.16em;
+}
+.golden-souls-card .premium-benefit {
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  gap:clamp(10px,2.1vw,15px);
+  padding:0 0 clamp(3px,1vw,8px);
+}
+.golden-souls-card .premium-benefit .premium-hero {
+  color:#a94c0c;
+  font-size:clamp(74px,18vw,119px);
+  line-height:.95;
+  font-weight:900;
+  letter-spacing:-.055em;
+}
+.golden-souls-card .premium-benefit .premium-benefit-copy {
+  color:#164b35;
+  max-width:25ch;
+  font:700 clamp(21px,5vw,31px)/1.28 Georgia,serif;
+  text-wrap:balance;
+  letter-spacing:0;
+}
+.golden-souls-card .detail {
+  max-width:43ch;
+  margin:0 auto;
+  padding:clamp(17px,3.7vw,24px) 0 0;
+  border-top:1px solid #d9bf91;
+  color:#56483c;
+  font-size:clamp(13px,3vw,16px);
+  line-height:1.55;
+  font-weight:400;
+  text-wrap:pretty;
+}
+@media(max-width:360px) {
+  .golden-souls-card .offer-heading {padding-inline:11px}
+  .golden-souls-card .offer-body {padding-inline:14px}
+  .golden-souls-card .premium-benefit .premium-hero {font-size:clamp(61px,18vw,74px)}
+  .golden-souls-card .premium-benefit .premium-benefit-copy {font-size:clamp(19px,5vw,23px)}
+}
+
+/* 6 décembre — NOOK COFFEE. Composition éditoriale exclusive : aucun fond ajouté. */
+.nook-card {
+  background:#fffaf0;
+  border:2px solid #d4ae68;
+}
+.nook-card .offer-heading {
+  padding:clamp(21px,4.7vw,32px) clamp(12px,3vw,24px) clamp(12px,2.8vw,19px);
+}
+.nook-card .merchant {
+  color:#07382c;
+  font-size:clamp(25px,6.2vw,39px);
+  letter-spacing:.025em;
+  line-height:1.1;
+}
+.nook-card .location {
+  margin-top:clamp(9px,2.3vw,15px);
+}
+.nook-card .offer-body {
+  padding:clamp(8px,2vw,15px) clamp(17px,4.4vw,34px) clamp(25px,5.3vw,38px);
+}
+.nook-card .content {gap:clamp(22px,5vw,34px)}
+.nook-card .offer-message {gap:0}
+.nook-card .premium-kicker {
+  margin:0 0 clamp(21px,4.7vw,35px);
+  font-size:clamp(11px,2.7vw,15px);
+  color:#79501e;
+  letter-spacing:.16em;
+}
+.nook-card .nook-main {
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  gap:clamp(2px,.8vw,6px);
+}
+.nook-card .nook-cookie-hero {
+  display:flex;
+  align-items:baseline;
+  justify-content:center;
+  gap:clamp(7px,1.7vw,13px);
+  color:#aa4b0c;
+  white-space:nowrap;
+  max-width:100%;
+  font:800 clamp(46px,10vw,75px)/1.08 Georgia,serif;
+  letter-spacing:-.045em;
+}
+.nook-card .nook-number,
+.nook-card .nook-cookie {font:inherit}
+.nook-card .nook-gift {
+  display:block;
+  color:#84283e;
+  font:800 clamp(22px,4.7vw,32px)/1.2 Arial,sans-serif;
+  letter-spacing:.18em;
+}
+.nook-card .nook-with {
+  display:block;
+  max-width:28ch;
+  margin:clamp(18px,4.1vw,30px) auto clamp(5px,1vw,8px);
+  padding-top:clamp(16px,3.5vw,24px);
+  border-top:1px solid #d8bd90;
+  color:#164b35;
+  font:700 clamp(19px,4.4vw,28px)/1.35 Georgia,serif;
+  text-wrap:balance;
+}
+.nook-card .detail {
+  max-width:42ch;
+  margin:0 auto;
+  color:#56483c;
+  font-size:clamp(13px,3vw,16px);
+  line-height:1.55;
+  text-wrap:pretty;
+}
+@media(max-width:360px) {
+  .nook-card .offer-body {padding-inline:13px}
+  .nook-card .nook-cookie-hero {font-size:clamp(40px,12.7vw,46px);gap:7px}
+  .nook-card .nook-gift {font-size:clamp(19px,5.6vw,22px)}
+  .nook-card .nook-with {font-size:clamp(18px,5.1vw,19px)}
+}
+
+/* 7 décembre — Les Cookies de Noël de Delphine. CSS limité à cette carte. */
+.delphine-card {background:#fffaf0;border:2px solid #d4ae68}
+.delphine-card .offer-heading {padding:clamp(21px,4.7vw,33px) clamp(14px,3.4vw,25px) clamp(9px,2.1vw,16px)}
+.delphine-card .merchant {
+  max-width:23ch;margin:0 auto;font-size:clamp(22px,5.5vw,35px);
+  line-height:1.14;letter-spacing:.004em;color:#07382c;text-wrap:balance;
+}
+.delphine-card .offer-body {padding:clamp(9px,2vw,16px) clamp(16px,4.5vw,33px) clamp(26px,5.5vw,40px)}
+.delphine-card .content {gap:clamp(19px,4.6vw,31px)}
+.delphine-card .offer-message {gap:0}
+.delphine-card .premium-kicker {
+  margin-bottom:clamp(24px,5vw,36px);font-size:clamp(11px,2.7vw,15px);
+  letter-spacing:.16em;color:#79501e;
+}
+.delphine-card .delphine-gift {
+  display:flex;align-items:center;flex-direction:column;
+  gap:clamp(4px,1vw,8px);width:100%;padding:0 0 clamp(12px,3vw,21px);
+}
+.delphine-card .delphine-intro {color:#164b35;font:600 clamp(18px,4.3vw,26px)/1.28 Georgia,serif}
+.delphine-card .delphine-hero {
+  display:block;max-width:100%;color:#ad4c0d;font:800 clamp(33px,8vw,52px)/1.12 Georgia,serif;
+  letter-spacing:-.035em;text-wrap:balance;
+}
+.delphine-card .delphine-free {
+  display:block;width:fit-content;margin:clamp(7px,1.5vw,12px) auto 0;
+  padding:clamp(8px,2vw,13px) 0 0;border-top:1px solid #d5b77f;
+  color:#84283e;font:800 clamp(26px,6.7vw,41px)/1.17 Georgia,serif;letter-spacing:.015em;
+}
+.delphine-card .detail {
+  max-width:40ch;margin:0 auto;color:#514436;
+  font-size:clamp(13px,3vw,16px);line-height:1.55;text-wrap:pretty;
+}
+@media(max-width:360px) {
+  .delphine-card .offer-heading {padding-inline:12px}
+  .delphine-card .offer-body {padding-inline:13px}
+  .delphine-card .merchant {font-size:clamp(20px,5.8vw,22px)}
+  .delphine-card .delphine-hero {font-size:clamp(30px,8.4vw,34px)}
+  .delphine-card .delphine-free {font-size:clamp(26px,7.2vw,29px)}
+}
+
+/* 8 décembre — La Coquetterie Vençoise : cadeau et montant minimum. */
+.coquetterie-card,.bonheur-card {background:#fffaf0;border:2px solid #d4ae68}
+.coquetterie-card .offer-heading,.bonheur-card .offer-heading {
+  padding:clamp(18px,4vw,28px) clamp(12px,3vw,23px) clamp(11px,2.5vw,17px);
+}
+.coquetterie-card .merchant,.bonheur-card .merchant {
+  font-size:clamp(19px,4.9vw,32px);
+  line-height:1.18;
+  letter-spacing:.005em;
+  color:#07382c;
+  text-wrap:balance;
+}
+.coquetterie-card .location {margin-top:clamp(8px,2vw,14px)}
+.coquetterie-card .offer-body,.bonheur-card .offer-body {
+  padding:clamp(11px,2.5vw,18px) clamp(15px,4vw,29px) clamp(22px,5.1vw,36px);
+}
+.coquetterie-card .content,.bonheur-card .content {gap:clamp(17px,4vw,28px)}
+.coquetterie-card .offer-message,.bonheur-card .offer-message {gap:0}
+.coquetterie-card .premium-kicker,.bonheur-card .premium-kicker {
+  margin:0 0 clamp(20px,4.8vw,34px);color:#79501e;
+  font-size:clamp(11px,2.7vw,15px);letter-spacing:.15em;
+}
+.coquetterie-card .coq-main {
+  display:flex;flex-direction:column;align-items:center;
+  gap:clamp(1px,.5vw,4px);width:100%;
+}
+.coquetterie-card .coq-object {
+  color:#164b35;font:700 clamp(24px,5.7vw,36px)/1.16 Georgia,serif;
+  text-wrap:balance;
+}
+.coquetterie-card .coq-gift {
+  color:#b04c0a;font:800 clamp(43px,10vw,69px)/1.06 Georgia,serif;
+  letter-spacing:-.035em;
+}
+.coquetterie-card .coq-minimum {
+  display:block;width:100%;margin:clamp(18px,4vw,27px) auto 0;
+  padding:clamp(14px,3.2vw,22px) 0 0;border-top:1px solid #ddc7a0;
+  color:#164b35;font:700 clamp(18px,4.2vw,25px)/1.4 Arial,sans-serif;
+}
+.coquetterie-card .coq-minimum strong {
+  color:#aa4b0c;font:800 clamp(29px,6.9vw,43px)/1.08 Georgia,serif;
+  white-space:nowrap;
+}
+.coquetterie-card .coq-eligibility {
+  max-width:32ch;margin:clamp(16px,3.4vw,24px) auto 0;
+  color:#164b35;font:600 clamp(17px,3.8vw,23px)/1.42 Arial,sans-serif;
+  text-wrap:balance;
+}
+.coquetterie-card .coq-value {
+  margin:clamp(7px,1.5vw,12px) auto 0;
+  color:#6a5948;font:400 clamp(13px,2.9vw,16px)/1.45 Arial,sans-serif;
+}
+.coquetterie-card .coq-value strong {color:#9d440b;font-weight:800;white-space:nowrap}
+.coquetterie-card .detail,.bonheur-card .detail {
+  max-width:44ch;margin:0 auto;padding-top:clamp(12px,2.7vw,19px);
+  border-top:1px solid #ddc7a0;
+  color:#514436;font:400 clamp(13px,3vw,16px)/1.55 Arial,sans-serif;
+  text-wrap:pretty;
+}
+
+/* 8 décembre — Les Créations du Bonheur : réduction, code et lien d'achat. */
+.bonheur-card .offer-heading {padding-bottom:clamp(9px,2vw,14px)}
+.bonheur-card .premium-kicker {margin-bottom:clamp(13px,3.3vw,22px)}
+.bonheur-card .bonheur-discount {
+  display:block;color:#aa4b0c;
+  font:850 clamp(69px,17vw,109px)/1 Arial,sans-serif;letter-spacing:-.055em;
+}
+.bonheur-card .bonheur-scope {
+  max-width:27ch;margin:clamp(8px,2vw,15px) auto 0;
+  color:#164b35;font:700 clamp(19px,4.5vw,29px)/1.33 Georgia,serif;
+  text-wrap:balance;
+}
+.bonheur-card .bonheur-code {
+  display:flex;flex-direction:column;align-items:center;justify-content:center;
+  gap:clamp(4px,1vw,7px);
+  margin:clamp(23px,5vw,35px) auto clamp(2px,.8vw,6px);
+  padding:clamp(12px,3vw,19px) clamp(12px,3vw,20px) 0;
+  border-top:1px solid #d4ae68;
+  color:#79501e;
+}
+.bonheur-card .bonheur-code>span:first-child {
+  font:600 clamp(13px,3vw,17px)/1.3 Arial,sans-serif;
+}
+.bonheur-card .bonheur-code strong {
+  color:#84283e;font:850 clamp(32px,8vw,52px)/1.1 Arial,sans-serif;
+  letter-spacing:.06em;overflow-wrap:anywhere;
+}
+.bonheur-card .bonheur-period {display:none}
+.bonheur-card .actions {gap:clamp(7px,2vw,12px)}
+.bonheur-card .actions .btn {min-height:46px;padding-inline:clamp(11px,2.8vw,19px)}
+@media(max-width:360px) {
+  .coquetterie-card .offer-heading,.bonheur-card .offer-heading {padding-inline:10px}
+  .coquetterie-card .offer-body,.bonheur-card .offer-body {padding-inline:12px}
+  .coquetterie-card .merchant,.bonheur-card .merchant {font-size:clamp(18px,5.3vw,20px)}
+  .coquetterie-card .coq-object {font-size:clamp(22px,6.5vw,25px)}
+  .coquetterie-card .coq-gift {font-size:clamp(40px,12vw,46px)}
+  .bonheur-card .bonheur-discount {font-size:clamp(63px,19vw,73px)}
+  .bonheur-card .bonheur-code strong {font-size:clamp(28px,9vw,35px)}
+  .bonheur-card .actions .btn {font-size:12px;padding-inline:10px}
+}
+
+/* 9 décembre — LA VENCE CÉLESTE. Deux prestations, prix distincts, aucun carré vert. */
+.vence-celeste-card {background:#fffaf0;border:2px solid #d4ae68}
+.vence-celeste-card .offer-heading {padding:clamp(19px,4.4vw,28px) clamp(12px,3.1vw,22px) clamp(9px,2vw,14px)}
+.vence-celeste-card .merchant {color:#07382c;font-size:clamp(24px,5.8vw,37px);line-height:1.12;letter-spacing:.012em}
+.vence-celeste-card .offer-body {padding:clamp(9px,2vw,16px) clamp(16px,4.3vw,34px) clamp(24px,5.1vw,36px)}
+.vence-celeste-card .content {gap:clamp(15px,3.4vw,24px)}
+.vence-celeste-card .offer-message {gap:0}
+.vence-celeste-card .premium-kicker {margin-bottom:clamp(12px,3vw,22px);color:#79501e;font-size:clamp(11px,2.7vw,15px);letter-spacing:.16em}
+.vence-celeste-card .celeste-option {display:flex;flex-direction:column;align-items:center;justify-content:center;width:100%;gap:clamp(8px,2vw,13px);padding:clamp(13px,3.2vw,21px) 0}
+.vence-celeste-card .celeste-option--second {margin-top:clamp(4px,1vw,8px);padding-top:clamp(22px,4.8vw,32px);border-top:1px solid #d4b98a}
+.vence-celeste-card .celeste-service {display:block;max-width:27ch;color:#164b35;font:750 clamp(17px,4.1vw,25px)/1.24 Arial,sans-serif;letter-spacing:.005em;text-wrap:balance}
+.vence-celeste-card .celeste-prices {display:grid;grid-template-columns:min-content max-content;align-items:baseline;justify-content:center;column-gap:clamp(8px,2vw,13px);row-gap:clamp(5px,1.2vw,9px);max-width:100%;margin:clamp(5px,1.4vw,10px) auto 0}
+.vence-celeste-card .celeste-at {color:#164b35;font:650 clamp(13px,3.2vw,17px)/1.3 Arial,sans-serif}
+.vence-celeste-card .celeste-new-price {color:#ad4c0d;font:850 clamp(43px,10.4vw,68px)/1.05 Georgia,serif;letter-spacing:-.038em;white-space:nowrap}
+.vence-celeste-card .celeste-old-price {grid-column:1/-1;justify-self:center;color:#706454;font:450 clamp(13px,3.2vw,17px)/1.2 Arial,sans-serif;white-space:nowrap;letter-spacing:0}
+.vence-celeste-card .celeste-old-price s {text-decoration-thickness:1.5px}
+.vence-celeste-card .celeste-description,.vence-celeste-card .celeste-duration {display:block;color:#69584a;font:450 clamp(13px,3.1vw,16px)/1.4 Arial,sans-serif;text-wrap:balance;max-width:32ch}
+.vence-celeste-card .detail {max-width:46ch;margin:0 auto;padding-top:clamp(12px,2.9vw,19px);border-top:1px solid #d7c29d;color:#514436;font:400 clamp(13px,3vw,16px)/1.55 Arial,sans-serif;text-wrap:pretty}
+.vence-celeste-card .actions .btn {min-height:46px;padding:11px clamp(14px,3.2vw,22px)}
+@media(max-width:360px) {
+.vence-celeste-card .offer-heading {padding-inline:10px}
+.vence-celeste-card .offer-body {padding-inline:12px}
+.vence-celeste-card .celeste-service {font-size:clamp(16px,4.65vw,18px)}
+.vence-celeste-card .celeste-new-price {font-size:clamp(37px,11.8vw,46px)}
+.vence-celeste-card .celeste-old-price {font-size:clamp(12px,3.3vw,14px)}
+}
+
+/* 10 décembre — Inside Shine : composition beauté, sans modification des données. */
+.inside-shine-card {background:#fffaf0;border:2px solid #d4ae68}
+.inside-shine-card .offer-heading {padding:clamp(20px,5vw,32px) 14px 10px}
+.inside-shine-card .merchant {font:700 clamp(24px,6vw,38px)/1.15 Georgia,serif;letter-spacing:.025em;color:#07382c}
+.inside-shine-card .offer-body {padding:12px clamp(15px,4vw,32px) clamp(24px,5vw,36px)}
+.inside-shine-card .content {gap:clamp(16px,4vw,25px)}
+.inside-shine-card .offer-message {gap:0}
+.inside-shine-card .premium-kicker {font-size:clamp(11px,2.7vw,15px);letter-spacing:.15em;margin-bottom:clamp(14px,3.5vw,24px)}
+.inside-shine-card .premium-benefit {gap:12px;padding:0}
+.inside-shine-card .premium-benefit .premium-hero {font:800 clamp(64px,19vw,112px)/1 Georgia,serif;letter-spacing:-.045em;color:#a94c0c;white-space:nowrap}
+.inside-shine-card .premium-benefit .premium-benefit-copy {font:700 clamp(19px,4.8vw,29px)/1.3 Georgia,serif;color:#164b35;max-width:29ch;text-wrap:balance}
+.inside-shine-card .detail {border-top:1px solid #d7c29d;padding-top:15px;margin:0 auto;font-size:clamp(12px,3vw,15px);line-height:1.5;color:#514436}
+.christmas-offers:has(.inside-shine-card) .creator-contact-link {font-size:clamp(11px,2.8vw,14px);line-height:1.35}
+
+/* 11 décembre — Jojo by Jojo et Atelier du Printemps, styles locaux. */
+.jojo-card,.atelier-printemps-card {background:#fffaf0;border:2px solid #d4ae68}
+.jojo-card .offer-heading,.atelier-printemps-card .offer-heading {padding:clamp(20px,4.8vw,30px) 12px 10px}
+.jojo-card .merchant,.atelier-printemps-card .merchant {font:700 clamp(21px,5.4vw,36px)/1.15 Georgia,serif;color:#07382c;text-wrap:balance}
+.jojo-card .offer-body,.atelier-printemps-card .offer-body {padding:12px clamp(14px,4vw,30px) 25px}
+.jojo-card .content,.atelier-printemps-card .content {gap:clamp(15px,3.5vw,24px)}
+.jojo-card .premium-kicker,.atelier-printemps-card .premium-kicker {font-size:clamp(11px,2.7vw,15px);letter-spacing:.15em;margin-bottom:12px}
+.jojo-card .premium-benefit .premium-hero {font:800 clamp(65px,18vw,108px)/1 Georgia,serif;color:#aa4b0c;letter-spacing:-.04em}
+.jojo-card .premium-benefit .premium-benefit-copy {font:700 clamp(19px,4.7vw,29px)/1.3 Georgia,serif;text-wrap:balance}
+.jojo-card .detail,.atelier-printemps-card .detail {border-top:1px solid #d7c29d;padding-top:14px;margin:0 auto;font-size:clamp(12px,3vw,15px);line-height:1.5;white-space:pre-line}
+.atelier-printemps-card .offer-message {gap:0}
+.atelier-printemps-card .premium-benefit,.atelier-printemps-card .premium-benefit--panel {background:transparent;border:0;border-radius:0;box-shadow:none;width:100%;padding:clamp(14px,3.5vw,24px) 0;gap:7px}
+.atelier-printemps-card .premium-benefit + .premium-benefit {border-top:1px solid #d7c29d}
+.atelier-printemps-card .premium-benefit .premium-hero,.atelier-printemps-card .premium-benefit--panel .premium-hero {color:#aa4b0c;font:800 clamp(49px,13vw,78px)/1.05 Georgia,serif;letter-spacing:-.035em}
+.atelier-printemps-card .premium-benefit .premium-benefit-copy,.atelier-printemps-card .premium-benefit--panel .premium-benefit-copy {color:#164b35;font:650 clamp(16px,4vw,23px)/1.35 Arial,sans-serif;text-wrap:balance}
+.atelier-printemps-card .premium-benefit:nth-of-type(4) .premium-hero {font-size:clamp(25px,6.5vw,40px);color:#84283e;max-width:20ch;text-wrap:balance}
+.atelier-printemps-card .premium-description {color:#164b35;font-size:clamp(16px,4vw,23px);padding:0;margin:0;text-wrap:balance}
+.christmas-offers:has(.jojo-card) .creator-contact-link {font-size:clamp(11px,2.8vw,14px);line-height:1.35}
+
+/* 12 décembre — affiner le prototype Papeterie sans changer son contenu. */
+.pms-card .offer-heading {padding:clamp(19px,4.5vw,30px) 12px 10px}
+.pms-card .merchant {font-size:clamp(20px,5.2vw,35px);line-height:1.15;text-wrap:balance}
+.pms-card .offer-body {padding:10px clamp(13px,4vw,30px) 24px}
+.pms-card .offer-message {gap:clamp(10px,2.6vw,17px)}
+.pms-card .pms-example {padding:clamp(12px,3vw,20px) 10px;gap:5px}
+.pms-card .pms-example strong {font-size:clamp(43px,11vw,72px)}
+.pms-card .pms-slogan {text-wrap:balance;margin:4px auto}
+.pms-card .detail {border-top:1px solid #d7c29d;padding-top:14px;font-size:clamp(12px,3vw,15px);line-height:1.55;white-space:pre-line}
+.christmas-offers:has(.pms-card) .creator-contact-link {font-size:clamp(11px,2.8vw,14px);line-height:1.35}
+
+/* 13 décembre — La Magie de Rose : composition locale, données inchangées. */
+.magie-rose-card {background:#fffaf0;border:2px solid #d4ae68}
+.magie-rose-card .offer-heading {padding:clamp(20px,5vw,32px) 12px 10px}
+.magie-rose-card .merchant {font:700 clamp(24px,6vw,38px)/1.15 Georgia,serif;color:#07382c;text-wrap:balance}
+.magie-rose-card .offer-body {padding:12px clamp(15px,4vw,32px) 26px}
+.magie-rose-card .content {gap:clamp(16px,4vw,26px)}
+.magie-rose-card .offer-message {gap:0}
+.magie-rose-card .premium-kicker {font-size:clamp(11px,2.7vw,15px);letter-spacing:.15em;margin-bottom:clamp(16px,4vw,27px)}
+.magie-rose-card .premium-benefit {padding:0;gap:12px}
+.magie-rose-card .premium-benefit .premium-hero {font:800 clamp(65px,19vw,112px)/1 Georgia,serif;color:#aa4b0c;letter-spacing:-.045em;white-space:nowrap}
+.magie-rose-card .premium-benefit .premium-benefit-copy {font:700 clamp(19px,4.8vw,29px)/1.3 Georgia,serif;color:#164b35;text-wrap:balance}
+.magie-rose-card .detail {border-top:1px solid #d7c29d;padding-top:15px;font-size:clamp(12px,3vw,15px);line-height:1.5;margin:0 auto}
+.magie-rose-card .actions .btn {min-height:46px;padding:12px 22px}
+.christmas-offers:has(.magie-rose-card) .creator-contact-link {font-size:clamp(11px,2.8vw,14px);line-height:1.35}
+
+/* 14 décembre — Mon Déclic Nutrition, prix mis en valeur. */
+.nutrition-card {background:#fffaf0;border:2px solid #d4ae68}
+.nutrition-card .offer-heading {padding:clamp(20px,5vw,32px) 12px 10px}
+.nutrition-card .merchant {font:700 clamp(22px,5.6vw,36px)/1.15 Georgia,serif;color:#07382c;text-wrap:balance}
+.nutrition-card .offer-body {padding:12px clamp(15px,4vw,32px) 26px}
+.nutrition-card .offer-message {gap:10px}
+.nutrition-card .premium-kicker {font-size:clamp(11px,2.7vw,15px);letter-spacing:.15em;margin-bottom:12px}
+.nutrition-card .nutrition-service {font:700 clamp(19px,4.8vw,29px)/1.3 Georgia,serif;color:#164b35;text-wrap:balance;max-width:28ch;margin:auto}
+.nutrition-card .nutrition-price {display:flex;align-items:baseline;justify-content:center;gap:8px;color:#164b35;font-size:16px}
+.nutrition-card .nutrition-price strong {font:800 clamp(64px,18vw,108px)/1 Georgia,serif;color:#aa4b0c;white-space:nowrap}
+.nutrition-card .nutrition-old {font:400 clamp(15px,3.6vw,20px)/1.4 Arial,sans-serif;color:#514436}
+.nutrition-card .detail {border-top:1px solid #d7c29d;padding-top:15px;font-size:clamp(12px,3vw,15px);line-height:1.5;margin:0 auto}
+.christmas-offers:has(.nutrition-card) .creator-contact-link {font-size:clamp(11px,2.8vw,14px);line-height:1.35}
+
+/* Contact Graphiste 360° — toutes les journées, sans modifier les offres. */
+.creator-contact {display:flex;flex-direction:column;align-items:center;gap:8px;text-align:center}
+.creator-contact .creator-contact-label {font-size:clamp(14px,3.5vw,18px);font-weight:700}
+.creator-contact-description {display:block;max-width:38ch;font-size:clamp(12px,3vw,15px);line-height:1.45;text-wrap:balance}
+.creator-contact-brand {display:block;font:700 clamp(20px,5vw,28px)/1.2 Georgia,serif}
+.christmas-offers .creator-contact-description {color:#fffaf0}
+.christmas-offers .creator-contact-brand {color:#f4cc7b}
+.creator-contact .creator-contact-link {font-size:clamp(12px,3vw,15px);line-height:1.35;min-height:44px;display:inline-flex;align-items:center;justify-content:center;padding:9px 18px;max-width:100%;width:auto}
+
+/* 15 décembre — Marianne, Au Cœur d’une Artis’Âme. */
+.marianne-card {background:#fffaf0;border:2px solid #d4ae68}
+.marianne-card .offer-heading {padding:clamp(20px,5vw,32px) 12px 10px}
+.marianne-card .merchant {font:700 clamp(24px,6vw,38px)/1.15 Georgia,serif;color:#07382c;text-wrap:balance}
+.marianne-card .marianne-name,.marianne-card .marianne-subtitle {display:block}
+.marianne-card .marianne-subtitle {font-size:.67em;margin-top:7px;letter-spacing:.015em}
+.marianne-card .offer-body {padding:12px clamp(15px,4vw,32px) 26px}
+.marianne-card .content {gap:clamp(16px,4vw,26px)}
+.marianne-card .offer-message {gap:12px}
+.marianne-card .premium-kicker {font-size:clamp(11px,2.7vw,15px);letter-spacing:.15em;margin-bottom:8px}
+.marianne-card .premium-description {font:600 clamp(17px,4.2vw,25px)/1.4 Georgia,serif;color:#164b35;text-wrap:balance;max-width:32ch;margin:0 auto;padding:0}
+.marianne-card .premium-benefit {border-top:1px solid #d7c29d;padding:18px 0 0;gap:8px}
+.marianne-card .premium-benefit .premium-hero {font:800 clamp(65px,19vw,112px)/1 Georgia,serif;color:#aa4b0c;letter-spacing:-.045em;white-space:nowrap}
+.marianne-card .premium-benefit .premium-benefit-copy {font:700 clamp(19px,4.8vw,29px)/1.3 Georgia,serif;color:#164b35;text-wrap:balance}
+.marianne-card .detail {border-top:1px solid #d7c29d;padding-top:15px;font-size:clamp(13px,3.2vw,16px);font-weight:700;line-height:1.5;color:#79501e;margin:0 auto;text-wrap:balance}
+.marianne-card .actions .btn {min-height:46px;padding:12px 22px}
+
+/* 16 décembre — AXA AOC */
+.axa-card .merchant {font:700 clamp(23px,6vw,38px)/1.15 Georgia,serif;color:#07382c}
+.axa-card .axa-name,.axa-card .axa-subtitle {display:block}
+.axa-card .axa-subtitle {font-size:.68em;margin-top:7px}
+.axa-card .offer-body {padding:12px clamp(15px,4vw,32px) 26px}
+.axa-card .offer-message {gap:12px}
+.axa-card .premium-kicker {font-size:clamp(11px,2.7vw,15px);letter-spacing:.15em;margin-bottom:8px}
+.axa-card .axa-intro {font:600 clamp(17px,4.4vw,25px)/1.4 Arial,sans-serif;text-wrap:balance}
+.axa-card .axa-transition,.axa-card .axa-or {font:400 clamp(14px,3.5vw,18px)/1.3 Georgia,serif;color:#79501e}
+.axa-card .axa-benefit {font:700 clamp(23px,6vw,38px)/1.2 Georgia,serif;color:#a94c0c;text-wrap:balance}
+.axa-card .detail {border-top:1px solid #d7c29d;padding-top:15px;font-size:clamp(12px,3vw,15px);line-height:1.5}
+
+/* 17 décembre — Matness Coffee */
+.matness-card .merchant{font:700 clamp(24px,6vw,38px)/1.15 Georgia,serif;color:#07382c}
+.matness-card .offer-body{padding:12px clamp(15px,4vw,32px) 26px}
+.matness-card .offer-message{gap:12px}
+.matness-card .premium-kicker{font-size:clamp(11px,2.7vw,15px);letter-spacing:.15em;margin-bottom:8px}
+.matness-card .matness-benefit{display:flex;flex-direction:column;align-items:center;gap:8px;width:100%;padding:14px 0}
+.matness-card .matness-benefit+.matness-benefit{border-top:1px solid #d7c29d;padding-top:22px}
+.matness-card .matness-benefit strong{font:700 clamp(30px,8vw,54px)/1.15 Georgia,serif;color:#aa4b0c;text-wrap:balance}
+.matness-card .matness-benefit span{font:700 clamp(17px,4.5vw,25px)/1.3 Arial,sans-serif;color:#164b35}
+.matness-card .detail{border-top:1px solid #d7c29d;padding-top:15px;font-size:clamp(12px,3vw,15px);line-height:1.5}
+
+/* 18 décembre — LM Boutique et Caroline */
+.lm-card .merchant,.caroline-card .merchant{font:700 clamp(24px,6vw,38px)/1.15 Georgia,serif;color:#07382c;text-wrap:balance}
+.lm-card .offer-heading,.caroline-card .offer-heading{padding:clamp(20px,5vw,32px) 12px 10px}
+.lm-card .offer-body{padding:12px clamp(15px,4vw,32px) 26px}
+.lm-card .offer-message{gap:12px}
+.lm-card .premium-kicker{font-size:clamp(11px,2.7vw,15px);letter-spacing:.15em;margin-bottom:12px}
+.lm-card .premium-benefit .premium-hero{font:800 clamp(65px,19vw,112px)/1 Georgia,serif;color:#aa4b0c;letter-spacing:-.045em;white-space:nowrap}
+.lm-card .premium-benefit .premium-benefit-copy{font:700 clamp(19px,4.8vw,29px)/1.3 Georgia,serif;color:#164b35;text-wrap:balance}
+.lm-card .detail{border-top:1px solid #d7c29d;padding-top:15px;font-size:clamp(12px,3vw,15px);line-height:1.5}
+.caroline-card .caroline-name,.caroline-card .caroline-subtitle{display:block}
+.caroline-card .caroline-subtitle{font:600 clamp(14px,3.7vw,21px)/1.35 Arial,sans-serif;margin-top:8px;text-transform:none;text-wrap:balance}
+
+/* 19 décembre — Galerie de la Pierre */
+.galerie-pierre-card .offer-heading{padding:clamp(22px,5vw,34px) 12px 10px}
+.galerie-pierre-card .merchant{font:700 clamp(23px,5.8vw,37px)/1.18 Georgia,serif;color:#07382c;text-wrap:balance}
+.galerie-pierre-card .offer-body{padding:12px clamp(16px,4vw,32px) 28px}
+.galerie-pierre-card .offer-message{gap:12px}
+.galerie-pierre-card .premium-kicker{font-size:clamp(11px,2.7vw,15px);letter-spacing:.15em;margin-bottom:5px}
+.galerie-pierre-card .galerie-slogan{font:italic 600 clamp(19px,4.8vw,28px)/1.35 Georgia,serif;color:#164b35;max-width:24ch;margin:auto;text-wrap:balance}
+.galerie-pierre-card .galerie-ornament{display:block;width:42%;height:1px;background:#d4ae68;margin:6px auto}
+.galerie-pierre-card .galerie-remise{font:700 clamp(66px,19vw,112px)/1 Georgia,serif;color:#aa4b0c;letter-spacing:-.04em;white-space:nowrap}
+.galerie-pierre-card .galerie-copy{font:700 clamp(19px,4.8vw,29px)/1.3 Georgia,serif;color:#164b35}
+.galerie-pierre-card .detail{border-top:1px solid #d7c29d;padding-top:15px;font-size:clamp(12px,3vw,15px);line-height:1.5;text-wrap:balance}
+
+/* 20 décembre — Patrice Arbona */
+.arbona-card .merchant{font:700 clamp(24px,6vw,38px)/1.15 Georgia,serif;color:#07382c;text-wrap:balance}
+.arbona-card .arbona-name,.arbona-card .arbona-subtitle{display:block}
+.arbona-card .arbona-subtitle{font-size:.65em;margin-top:8px}
+.arbona-card .offer-heading{padding:clamp(20px,5vw,32px) 12px 10px}
+.arbona-card .offer-body{padding:12px clamp(15px,4vw,32px) 26px}
+.arbona-card .offer-message{gap:12px}
+.arbona-card .premium-kicker{font-size:clamp(11px,2.7vw,15px);letter-spacing:.15em;margin-bottom:12px}
+.arbona-card .premium-benefit .premium-hero{font:800 clamp(65px,19vw,112px)/1 Georgia,serif;color:#aa4b0c;letter-spacing:-.045em;white-space:nowrap}
+.arbona-card .premium-benefit .premium-benefit-copy{font:700 clamp(19px,4.8vw,29px)/1.3 Georgia,serif;color:#164b35;text-wrap:balance}
+.arbona-card .detail{border-top:1px solid #d7c29d;padding-top:15px;font-size:clamp(12px,3vw,15px);line-height:1.5}
+
+.arbona-card .premium-kicker{margin-bottom:0}
+.arbona-card .premium-benefit{padding-top:0;margin-top:0}
+.arbona-card .offer-message{gap:8px}
+
+/* 21 décembre — Galerie de la Pierre, offre en ligne */
+.galerie-web-card .fine{border:1px solid #d4ae68;border-radius:8px;padding:12px 16px;margin:0 auto;color:#164b35;font-size:clamp(15px,4vw,22px);text-align:center}
+.galerie-web-card .fine strong{display:block;color:#84283e;letter-spacing:.08em;margin-top:4px}
+.galerie-web-card .offer-message{gap:9px}
+.galerie-web-card .actions{gap:10px}
+
+/* 22 décembre — Co’Keit */
+.cokeit-card .offer-message{gap:10px}
+.cokeit-card .galerie-copy{max-width:28ch;margin:auto;text-wrap:balance}
+
+/* 23 décembre — Taline */
+.taline-card .taline-name,.taline-card .taline-subtitle{display:block}
+.taline-card .taline-subtitle{font-size:.65em;margin-top:8px;text-wrap:balance}
+.taline-card .taline-hero{font:700 clamp(32px,9vw,62px)/1.15 Georgia,serif;color:#aa4b0c;white-space:nowrap}
+.taline-card .offer-message{gap:10px}
+.taline-card .galerie-copy{max-width:25ch;margin:auto;text-wrap:balance}
+
+/* 24 décembre — L’Artisanat Avance */
+.artisanat-card .offer-message{gap:10px}
+.artisanat-card .galerie-copy{max-width:26ch;margin:auto;text-wrap:balance}
+
+
+/* Accueil : image de reflet fournie, sans transformation. */
+.home-reflection{box-sizing:border-box;aspect-ratio:9/16;background:linear-gradient(to bottom,transparent 0%,rgba(0,12,24,.22) 35%,rgba(0,12,24,.48) 100%),url('assets/reflet-noel.jpeg.PNG') center top / 100% auto no-repeat;background-color:#09243a;display:flex;flex-direction:column;justify-content:center;align-items:center;padding:clamp(18px,5vw,38px) 12px;color:#fffaf0}
+.home-reflection .mode-caption{color:#fffaf0;text-shadow:0 1px 5px #000;background:transparent}
+.home-reflection .creator-contact{color:#fffaf0;background:transparent;text-shadow:0 1px 5px #000}
+.home-reflection .creator-contact-label,.home-reflection .creator-contact-description{color:#fffaf0}
+.home-reflection .creator-contact-brand{color:#f4cc7b}
+.home-reflection .creator-contact-link{text-shadow:none}
+
+/* Comment ça marche : prolongement du décor, sans bande crème. */
+.app:has(> .qr-image){background:#062e25 url('assets/fond-offres.webp') center bottom / 100% auto no-repeat}
+.app:has(> .qr-image) > .navigation{padding-top:18px;background:transparent}
+.app:has(> .qr-image) > .creator-contact{color:#fffaf0;background:transparent;padding:20px 12px 32px}
+.app:has(> .qr-image) .creator-contact-label,.app:has(> .qr-image) .creator-contact-description{color:#fffaf0}
+.app:has(> .qr-image) .creator-contact-brand{color:#f4cc7b}
+
+/* Raccord fondu exclusivement sur la zone basse sans texte du visuel QR. */
+.app:has(> .qr-image) > .qr-image{background:transparent}
+.app:has(> .qr-image) > .qr-image img{-webkit-mask-image:linear-gradient(to bottom,#000 0%,#000 85%,transparent 100%);mask-image:linear-gradient(to bottom,#000 0%,#000 85%,transparent 100%)}
+.app:has(> .qr-image){background-size:100% auto;background-position:center bottom;background-repeat:no-repeat}
+
+/* Accueil uniquement : raccord du reflet et lisibilité du contact. */
+.home-reflection{position:relative; margin-top:-1px;justify-content:flex-end;padding-bottom:clamp(35px,10vw,76px);background-image:linear-gradient(to bottom,transparent 0%,transparent 30%,rgba(0,12,24,.25) 55%,rgba(0,12,24,.58) 100%),url('assets/reflet-noel.jpeg.PNG')}
+.app:has(> .home-reflection) > .full-image{z-index:1}
+.app:has(> .home-reflection) > .full-image::after{content:'';position:absolute;left:0;right:0;bottom:-1px;height:clamp(12px,4vw,30px);background:linear-gradient(to bottom,transparent,rgba(32,23,20,.16));pointer-events:none}
+.home-reflection::before{content:'';position:absolute;left:0;right:0;top:0;height:clamp(20px,7vw,50px);background:url('assets/accueil.webp') center bottom / 100% auto no-repeat;transform:scaleY(-1);mask-image:linear-gradient(to top,#000,transparent);-webkit-mask-image:linear-gradient(to top,#000,transparent);pointer-events:none}
+
+/* QR : réduire le vide sous Sans inscription, sans couper le texte. */
+.app:has(> .qr-image) > .qr-image{margin-bottom:clamp(-112px,-21vw,-60px)}
+.app:has(> .qr-image) > .navigation{position:relative;z-index:1}
+
+/* Accueil : reflet recadré verticalement, sans déformation. */
+.home-reflection{aspect-ratio:auto;min-height:0;padding-top:clamp(20px,5vw,38px);padding-bottom:clamp(30px,8vw,60px);justify-content:flex-start;background-size:100% 100%,100% auto;background-position:center top}
+
+/* 8 décembre : supprimer les traits séparateurs internes de la Coquetterie uniquement. */
+.coquetterie-card .offer-heading,.coquetterie-card .coq-minimum,.coquetterie-card .detail,.coquetterie-card .offer-line+.offer-line{border-top:0;border-bottom:0}
+
+/* Accueil et QR : fin de page sans publicité commerciale. */
+.home-reflection{padding-bottom:clamp(25px,7vw,50px)}
+.app:has(> .qr-image) > .navigation{padding-bottom:32px}
+.christmas-offers > .creator-contact{padding:18px 12px}
+
+
+/* 4 décembre — édition Hair Spa, exclusivement Serenity. */
+.offer.serenity-card.editorial-card{background:#fcf8ef;border:1px solid #bba273;border-radius:20px;overflow:hidden;box-shadow:0 12px 32px #102e2940}
+.offer.serenity-card .offer-heading{background:#173d35;color:#fff8e9;padding:26px 12px 22px;border-bottom:3px double #cbb58a}
+.offer.serenity-card .merchant{color:#fff8e9;gap:8px;line-height:1.08}
+.offer.serenity-card .serenity-name{font-family:Georgia,'Times New Roman',serif;font-weight:400;text-transform:none;font-size:clamp(25px,6.6vw,43px);letter-spacing:-.035em}
+.offer.serenity-card .serenity-subtitle{color:#e6d0a6;font-size:12px;letter-spacing:.34em;text-transform:uppercase;font-weight:600}
+.offer.serenity-card .location{color:#f4ead8;font-size:13px;margin-top:12px}
+.offer.serenity-card .offer-body{background:#fcf8ef;padding:20px clamp(12px,4vw,30px)}
+.offer.serenity-card .content{gap:16px}
+.offer.serenity-card .offer-message{gap:12px}
+.offer.serenity-card .premium-kicker{color:#785c34;font-size:11px;letter-spacing:.2em;padding:0;border:0}
+.offer.serenity-card .serenity-main{display:flex;flex-direction:column;align-items:center;gap:7px;background:#173d35;border:1px solid #bba273;outline:1px solid #d6c39d;outline-offset:-6px;border-radius:12px;padding:22px 10px 24px;width:100%}
+.offer.serenity-card .serenity-discount{font-family:Georgia,'Times New Roman',serif;font-weight:400;color:#f5dfb6;font-size:clamp(64px,18vw,112px);letter-spacing:-.055em;line-height:1.05}
+.offer.serenity-card .serenity-main-copy{color:#fff8e9;font-size:clamp(16px,4.2vw,24px);font-weight:500;line-height:1.3}
+.offer.serenity-card .serenity-tariff-intro{display:block;color:#785c34;font-size:10px;letter-spacing:.18em;border:0;padding:7px 0 0}
+.offer.serenity-card .serenity-tariff-row,.offer.serenity-card .serenity-tariff-row+.serenity-tariff-row{display:flex;flex-direction:column;align-items:center;gap:7px;border:1px solid #d8c8a9;border-radius:9px;padding:13px 8px;background:#fffdf7;width:100%}
+.offer.serenity-card .serenity-service{font-size:clamp(12px,3.5vw,18px);font-weight:600;letter-spacing:.075em;color:#173d35}
+.offer.serenity-card .serenity-price{gap:5px 12px;align-items:baseline;justify-content:center;flex-wrap:wrap}
+.offer.serenity-card .serenity-current-price{font-family:Georgia,'Times New Roman',serif;font-weight:400;color:#783247;font-size:clamp(30px,8vw,48px);line-height:1.05}
+.offer.serenity-card .serenity-old-price{color:#6c6357;font-size:clamp(12px,3vw,16px)}
+.offer.serenity-card .detail{border-top:1px solid #cbb58a;padding-top:13px;color:#49453d;font-size:13px;line-height:1.5}
+.offer.serenity-card .actions{gap:8px;flex-wrap:wrap}
+.offer.serenity-card .actions .btn{background:#173d35;color:#fff8e9;border:1px solid #bba273;border-radius:7px;font-size:13px;padding:12px 14px;box-shadow:none}
+.offer.serenity-card .actions .btn.alt{background:#fffdf7;color:#173d35}
+
+
+/* Collection Noël — charte Serenity, sans modifier les compositions propres. */
+.offer:not(.serenity-card){background:#fcf8ef;border:1px solid #bba273;border-radius:20px;overflow:hidden;box-shadow:0 12px 32px #102e2940}
+.offer:not(.serenity-card) .offer-heading{background:#173d35;color:#fff8e9;padding:26px 12px 22px;border-bottom:3px double #cbb58a}
+.offer:not(.serenity-card) .merchant{color:#fff8e9;font-family:Georgia,'Times New Roman',serif;font-weight:400;text-transform:none;letter-spacing:-.025em;line-height:1.15;overflow-wrap:anywhere}
+.offer:not(.serenity-card) .merchant span{color:inherit}
+.offer:not(.serenity-card) .merchant [class$="-subtitle"]{color:#e6d0a6;font-family:system-ui,sans-serif;font-size:.55em;letter-spacing:.12em;text-transform:uppercase;font-weight:600}
+.offer:not(.serenity-card) .location{color:#f4ead8;font-size:13px;margin-top:12px}
+.offer:not(.serenity-card) .offer-body{background:#fcf8ef;padding:20px clamp(12px,4vw,30px)}
+.offer:not(.serenity-card) .content{gap:16px}
+.offer:not(.serenity-card) .premium-kicker,.offer:not(.serenity-card) .pms-kicker{color:#785c34;font-size:11px;letter-spacing:.16em;padding:0;border:0}
+.offer:not(.serenity-card) .premium-benefit{background:#173d35;color:#fff8e9;border:1px solid #bba273;outline:1px solid #d6c39d;outline-offset:-6px;border-radius:12px;padding:22px 12px;width:100%;box-sizing:border-box}
+.offer:not(.serenity-card) .premium-benefit .premium-hero,.offer:not(.serenity-card) .premium-benefit .premium-inline-value{color:#f5dfb6;font-family:Georgia,'Times New Roman',serif;font-weight:400;line-height:1.12;overflow-wrap:anywhere}
+.offer:not(.serenity-card) .premium-benefit .premium-benefit-copy,.offer:not(.serenity-card) .premium-benefit .premium-gift{color:#fff8e9}
+.offer:not(.serenity-card) :is(.bonheur-discount,.galerie-remise,.taline-hero,.delphine-free,.nook-gift,.coq-gift){display:block;background:#173d35;color:#f5dfb6;border:1px solid #bba273;outline:1px solid #d6c39d;outline-offset:-6px;border-radius:12px;padding:20px 10px;width:100%;box-sizing:border-box;font-family:Georgia,'Times New Roman',serif;font-weight:400;line-height:1.15;overflow-wrap:anywhere}
+.offer:not(.serenity-card) .detail{border-top:1px solid #cbb58a;padding-top:13px;color:#49453d;font-size:13px;line-height:1.5}
+.offer:not(.serenity-card) .actions{gap:8px;flex-wrap:wrap}
+.offer:not(.serenity-card) .actions .btn{background:#173d35;color:#fff8e9;border:1px solid #bba273;border-radius:7px;font-size:13px;padding:12px 14px;box-shadow:none}
+.offer:not(.serenity-card) .actions .btn.alt{background:#fffdf7;color:#173d35}
+
+/* Edition Noël — composition typographique, sans décor photographique synthétique. */
+:root{background:#e8e3d8;color:#173c31;font-family:Arial,Helvetica,sans-serif}
+.app{max-width:760px;background:#faf7ef}
+.editorial-screen{min-height:100svh;display:flex;flex-direction:column}
+.edition-brand{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:22px clamp(20px,5vw,40px);font:700 15px/1.3 Arial,sans-serif;border-bottom:1px solid #c9c1ae;color:#173c31}
+.edition-brand span{font-size:11px;letter-spacing:.1em;text-transform:uppercase;white-space:nowrap}
+.edition-hero{padding:clamp(42px,10vw,90px) clamp(24px,7vw,56px);background:#173c31;color:#faf7ef;flex:1;display:flex;flex-direction:column;justify-content:center;align-items:flex-start}
+.edition-eyebrow{font:700 12px/1.5 Arial,sans-serif;letter-spacing:.15em;text-transform:uppercase;color:#bfa16b;margin:0 0 24px}
+.edition-hero h1,.edition-guide h1{font:400 clamp(48px,12vw,92px)/.99 Georgia,serif;letter-spacing:-.045em;margin:0 0 24px;text-wrap:balance}
+.edition-hero p:not(.edition-eyebrow){font:400 clamp(17px,4vw,23px)/1.55 Arial,sans-serif;max-width:35ch;margin:0 0 28px}
+.edition-cta{display:flex;justify-content:space-between;align-items:center;gap:18px;width:100%;max-width:420px;padding:17px 20px;background:#faf7ef;color:#173c31;border:0;border-radius:2px;font-weight:700;min-height:52px;text-align:left}
+.edition-rule{width:100%;border-top:1px solid #bfa16b;margin:35px 0 25px}
+.edition-hero .edition-note{font-size:14px!important;margin-bottom:0!important}
+.edition-guide{padding:40px clamp(22px,6vw,48px);flex:1}
+.edition-guide h1{font-size:clamp(35px,8vw,60px)}
+.edition-guide .edition-eyebrow{color:#765522}
+.edition-guide ol{padding-left:24px;margin:32px 0}
+.edition-guide li{padding:18px 4px;border-bottom:1px solid #c9c1ae;font-size:18px;line-height:1.45}
+.edition-guide p{line-height:1.5}
+.christmas-offers{background:#faf7ef!important;min-height:100svh}
+.christmas-offers::before{display:none!important}
+.poster-head{aspect-ratio:auto;height:auto;padding-bottom:24px;background:#173c31;color:#faf7ef}
+.poster-head .edition-brand{color:#faf7ef;border-color:#587266}
+.poster-date{position:static;height:auto;margin:24px 20px 10px;color:#e1c28a;font:700 13px/1.5 Arial,sans-serif;text-align:center}
+.poster-head h1{font:400 clamp(30px,7vw,52px)/1.1 Georgia,serif;text-align:center;margin:0 16px}
+.poster-body{padding:24px clamp(12px,4vw,32px);gap:18px}
+.offers{gap:24px}
+.app .offer{border:1px solid #c9c1ae!important;border-radius:2px!important;box-shadow:none!important;background:#fffdf7!important}
+.app .offer .offer-heading{background:#173c31!important;border:0!important;padding:24px 16px!important}
+.app .offer .merchant{color:#fffdf7!important;font-family:Georgia,serif!important;font-weight:400!important;text-transform:none!important;letter-spacing:0!important;line-height:1.15!important}
+.app .offer .location{color:#e8ddc7!important}
+.app .offer .offer-body{padding:24px clamp(15px,4vw,32px)!important}
+.app .offer .premium-kicker{color:#765522!important;letter-spacing:.12em!important}
+.app .offer .detail{color:#48453d!important;font-size:14px!important;line-height:1.6!important}
+.app .offer .premium-benefit,.app .offer .serenity-main{background:transparent!important;border-radius:0!important;border:0!important;color:#173c31!important;box-shadow:none!important}
+.app .offer .premium-hero,.app .offer .serenity-discount{color:#812d3e!important;font-family:Georgia,serif!important;font-weight:400!important}
+.app .offer .premium-benefit-copy,.app .offer .serenity-main-copy,.app .offer .premium-inline-value,.app .offer .premium-gift{color:#173c31!important}
+.app .offer .galerie-ornament{display:none!important}
+.app .btn,.app .creator-contact-link{border-radius:2px!important;min-height:48px;background:#173c31!important;color:#fffdf7!important;border:1px solid #173c31!important;box-shadow:none!important}
+.app .btn.alt{background:#fffdf7!important;color:#173c31!important}
+.app .notice{border:0;border-top:1px solid #c9c1ae;border-radius:0;background:transparent;color:#48453d;font-weight:400}
+.christmas-offers .creator-contact-label,.christmas-offers .creator-contact-description,.christmas-offers .creator-contact-brand{color:#173c31!important;text-shadow:none!important}
+.poster-foot{background:transparent}
+@media(max-width:360px){.edition-brand{font-size:13px;padding:16px}.edition-hero h1{font-size:46px}.poster-body{padding-inline:10px}}
